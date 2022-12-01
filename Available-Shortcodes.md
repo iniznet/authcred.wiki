@@ -75,9 +75,3 @@ Arguments:
 * `title = ''`
 * `btn_label => ''`
 * `e_rate = ''`
-
-### `authcred-buy-dynamic`
-____
-Display form templates.
-
-## Navigation Only
