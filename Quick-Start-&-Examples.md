@@ -77,9 +77,12 @@ Let's start by creating a normal page and putting the shortcode below,
 We're at last step is to create a menu item navigation where people can see their balance, top up, log in, and log out. To do so by going to `Appearance` > `Menus` > Select the menu you want to create.
 
 You can create a menu item by this widget,
+
 ![image](https://user-images.githubusercontent.com/34362833/204965587-fac26407-7707-4408-8175-386d0834d9b1.png)
 
 Then configure them as below,
-Note: Putting the point balance shortcode on top of the Top Up page menu item is a personal preference, you can split them into two to look clearer.
+
+**Note:** Putting the point balance shortcode on top of the Top Up page menu item is a personal preference, you can split them into two to look clearer.
+
 ![image](https://user-images.githubusercontent.com/34362833/204965535-643faad0-b6a6-4437-a4c0-54e9553a6a9f.png)
 
