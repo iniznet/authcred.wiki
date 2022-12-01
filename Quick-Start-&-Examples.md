@@ -33,6 +33,25 @@ Before we go into this, the setup is based on personal preference so feel free t
 
 Now, let's set up the AuthCRED by finding `AuthCRED` in WordPress dashboard menu, and configure them to your own preference. If you wanted an in-depth explanation of each of those setting, please go to [Settings](https://github.com/iniznet/authcred/wiki/Settings)
 
+### Create a locked chapter or advanced chapter
+
+We want to create a locked chapter that should be published within 3 days or a specific date. So let's start by creating a new chapter first, then you should able to see there's a new widget called `Sell Content` and do as below.
+
+![image](https://user-images.githubusercontent.com/34362833/205094115-14be3e76-b8b3-4ccc-a399-cb5b31be0a32.png)
+
+Then set the scheduled date, in this case, we want it on 3 December. Click `OK` and finally click the `Schedule` button!
+
+![image](https://user-images.githubusercontent.com/34362833/205094284-c9a3eca1-a6d3-4ceb-bc99-01e5c5ab9330.png)
+
+Try to log in as a normal user and you should have this,
+
+![image](https://user-images.githubusercontent.com/34362833/205095393-f2074366-0e83-400c-a4a0-dc5493a06660.png)
+
+If you didn't see that, it may be because the user doesn't have enough points to pay in this case go to `Users` in WordPress Dashboard and adjust the user balance,
+
+![image](https://user-images.githubusercontent.com/34362833/205095804-f623c6a8-8c2d-4711-802d-e30ddc9ba947.png)
+
+
 ## Examples
 
 Shortcodes written below will not be explained properly, please go to [Available Shortcodes](https://github.com/iniznet/authcred/wiki/Available-Shortcodes) for an in-depth explanation.
