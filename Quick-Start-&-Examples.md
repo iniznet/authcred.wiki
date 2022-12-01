@@ -1,6 +1,6 @@
 ## Quick Start
 
-Before we start, I need to explain how authentication work in the plugin. It's pretty similar to WordPress but the password is randomized by default so there's no password input when registering, instead, AuthCRED will send email confirmation + ask the user to set their password.
+Before we start, the AuthCRED authentication system needs to be explained how it works. It's pretty similar to WordPress but the password is randomized by default so there's no password input when registering, instead, AuthCRED will send email confirmation + ask the user to set their password.
 
 ### Getting Started
 
