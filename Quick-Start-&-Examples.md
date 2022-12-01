@@ -45,6 +45,8 @@ Register:
 ```md
 [authcred login_id="8974" type="register"][/authcred]
 ```
+![image](https://user-images.githubusercontent.com/34362833/204982450-70c4a529-92e6-4ba5-8d6c-d206eac93825.png)
+
 
 Login:
 ```md
