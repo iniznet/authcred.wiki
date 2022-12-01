@@ -70,7 +70,7 @@ Arguments:
 * `ctype = 'mycred_default'`
 * `amount = ''`
 * `gift_to = ''`
-* 'class' => 'authcred-buy myCRED-buy-form mt-4 no-underline text-black dark:text-white',
+* `class = 'authcred-buy myCRED-buy-form mt-4 no-underline text-black dark:text-white'`
 * `login = $mycredDefaultLoginMessage`
 * `title = ''`
 * `btn_label => ''`
