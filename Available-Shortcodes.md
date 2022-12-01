@@ -57,7 +57,7 @@ Arguments:
 * `cost = null`
 * `gift_to = ''`
 * `class = 'authcred-buy mycred-buy-link btn btn-primary btn-lg mt-4 no-underline text-black dark:text-white'`
-* `login = $mycredDefaultLoginMessage`
+* `login = $mycredDefaultLoginMessage`: show to non-logged-in user.
 * `title = ''`
 * `btn_label => ''`
 
@@ -71,7 +71,7 @@ Arguments:
 * `amount = ''`
 * `gift_to = ''`
 * `class = 'authcred-buy myCRED-buy-form mt-4 no-underline text-black dark:text-white'`
-* `login = $mycredDefaultLoginMessage`
+* `login = $mycredDefaultLoginMessage`: show to non-logged-in user.
 * `title = ''`
 * `btn_label => ''`
 * `e_rate = ''`
