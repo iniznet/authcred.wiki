@@ -93,6 +93,15 @@ Let's start by creating a normal page and putting the shortcode below,
 ```
 ![image](https://user-images.githubusercontent.com/34362833/204962467-84fbbda3-e2be-441f-8659-ba5a3618dd37.png)
 
+Psst, since [v1.3.0](https://github.com/iniznet/authcred/releases/tag/v1.3.0) was released, you're now able to add your own custom cost in the built-in mycred `mycred_buy` shortcode by adding `cost` argument.
+
+The plugin also has the custom design of `mycred_buy_form`,
+```md
+[authcred-buy-dynamic gateway="paypal-standard" title="Point Title" btn_label="Buy Points"]This is "Point Title" points that will unlock your path to advanced chapters[/authcred-buy-dynamic]
+```
+![image](https://user-images.githubusercontent.com/34362833/205492522-b037587b-b3be-4798-b80e-f4226f78f104.png)
+
+
 ### Create user icon, balance, login, and logout link navigation
 
 We're at last step is to create a menu item navigation where people can see their balance, top up, log in, and log out. To do so by going to `Appearance` > `Menus` > Select the menu you want to create.
@@ -107,3 +116,10 @@ Then configure them as below,
 
 ![image](https://user-images.githubusercontent.com/34362833/204965535-643faad0-b6a6-4437-a4c0-54e9553a6a9f.png)
 
+### using Table of Contents shortcode
+
+```md
+[authcred-toc category="series-a" replace="Series A" prepend="Chapter " lock="icon"]
+```
+
+![image](https://user-images.githubusercontent.com/34362833/205492618-0a448ffb-5f25-49dd-8cc7-b3be460e0759.png)
