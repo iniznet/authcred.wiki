@@ -97,6 +97,8 @@ Psst, since [v1.3.0](https://github.com/iniznet/authcred/releases/tag/v1.3.0) wa
 ```md
 [mycred_buy gateway="paypal-standard" amount="60" gift_to="author" cost=1]Buy This Author 60 Points[/mycred_buy]
 ```
+![image](https://user-images.githubusercontent.com/34362833/205493389-5f69b089-fdf5-4ba4-854d-a6c08c15def4.png)
+
 
 The plugin also has the custom design of `mycred_buy_form`,
 ```md
