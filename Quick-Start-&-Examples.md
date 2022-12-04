@@ -94,6 +94,9 @@ Let's start by creating a normal page and putting the shortcode below,
 ![image](https://user-images.githubusercontent.com/34362833/204962467-84fbbda3-e2be-441f-8659-ba5a3618dd37.png)
 
 Psst, since [v1.3.0](https://github.com/iniznet/authcred/releases/tag/v1.3.0) was released, you're now able to add your own custom cost in the built-in mycred `mycred_buy` shortcode by adding `cost` argument.
+```md
+[mycred_buy gateway="paypal-standard" amount="60" gift_to="author" cost=1]Buy This Author 60 Points[/mycred_buy]
+```
 
 The plugin also has the custom design of `mycred_buy_form`,
 ```md
