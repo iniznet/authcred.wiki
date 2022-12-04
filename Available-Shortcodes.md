@@ -73,5 +73,24 @@ Arguments:
 * `class = 'authcred-buy myCRED-buy-form mt-4 no-underline text-black dark:text-white'`
 * `login = $mycredDefaultLoginMessage`: show to non-logged-in user.
 * `title = ''`
-* `btn_label => ''`
+* `btn_label = ''`
 * `e_rate = ''`
+
+### `authcred-toc`
+____
+Display a list of posts you want to do.
+
+Arguments:
+* `post_type = 'post'`
+* `post_status = array('publish', 'future')`
+* `category = 'uncategorized'`: Only use category or taxonomy, you can't use both.
+* `taxonomy = null`: Only use category or taxonomy, you can't use both.
+* `term = null`: Required if you're using taxonomy.
+* `limit = -1`: Limit how many posts  to show in the list.
+* `replace = array()`: This can be a single word/string or array that will be removed.
+* `replace_num = 0`: Remove the first number of string characters.
+* `prepend = ''`: Add something before the post title.
+* `append = ''`: Add something after the post title.
+* `lock = null`: Display a locked text, accept `plain` for "(Locked)", `icon` for the lock icon, and you can put your own custom text.
+* `unlock = null`: Display an unlocked text, accept `plain` for "(Unlocked)", `icon` for the lock icon, and you can put your own custom text.
+* `bullet = 'dot': Accept `dot`/`disc`, `number`/`decimal`, and `none`.
