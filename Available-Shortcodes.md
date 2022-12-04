@@ -44,7 +44,7 @@ Arguments:
 * `forgot_id = ''`
 * `type = ''`: accept `register`, `login`, `forgot`, and `change`
 * `class = ''`
-* `goto = null`: page ID or link redirect after being logout
+* `goto = null`: page ID or link redirect after form success
 
 ### `authcred-buy`
 ____
