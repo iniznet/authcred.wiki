@@ -116,7 +116,7 @@ Then configure them as below,
 
 ![image](https://user-images.githubusercontent.com/34362833/204965535-643faad0-b6a6-4437-a4c0-54e9553a6a9f.png)
 
-### using Table of Contents shortcode
+### Using Table of Contents shortcode
 
 ```md
 [authcred-toc category="series-a" replace="Series A" prepend="Chapter " lock="icon"]
